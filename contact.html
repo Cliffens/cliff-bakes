@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — CLIFF BAKES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="navbar" role="navigation" aria-label="Primary">
+      <a class="brand" href="index.html"><img src="images/logo.jpg" alt="CLIFF BAKES logo" /><span class="name">CLIFF BAKES</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <button id="themeToggle" class="btn btn-ghost" type="button" aria-label="Toggle theme">🌙 Dark</button>
+        <a class="cart" href="cart.html" aria-label="Open cart">🛒 <span class="count" aria-live="polite">0</span></a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="form-card" aria-labelledby="contactTitle">
+      <h1 id="contactTitle">Contact Us</h1>
+      <p>Fill out the form and we’ll get back to you shortly.</p>
+      <div style="display:none;" class="alert" role="alert" aria-live="assertive">
+        <ul id="formErrors" style="margin:0; padding-left: 1rem;"></ul>
+      </div>
+      <form id="contactForm" novalidate>
+        <div class="form-grid">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="e.g., Jane Doe" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="e.g., jane@example.com" required />
+          </div>
+          <div class="full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us what you need..." required></textarea>
+          </div>
+        </div>
+        <p style="margin-top: .75rem"><button class="btn btn-primary" type="submit">Submit</button></p>
+      </form>
+    </section>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <footer>
+    <div class="foot">
+      <address><strong>CLIFF BAKES</strong><br>Nairobi, Kasarani — Hunters<br>Phone: +254 798202730</address>
+      <small>© <span id="year"></span> CLIFF BAKES. All rights reserved.</small>
+    </div>
+  </footer>
+  <script src="assets/js/script.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Cart — CLIFF BAKES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="navbar" role="navigation" aria-label="Primary">
+      <a class="brand" href="index.html"><img src="images/logo.jpg" alt="CLIFF BAKES logo" /><span class="name">CLIFF BAKES</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <button id="themeToggle" class="btn btn-ghost" type="button" aria-label="Toggle theme">🌙 Dark</button>
+        <a class="cart" href="cart.html" aria-current="page" aria-label="Open cart">🛒 <span class="count" aria-live="polite">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h1>Your Cart</h1>
+    <section id="cartWrap" class="cart-wrap" aria-labelledby="cartTitle">
+      <div class="cart-items"></div>
+      <div class="cart-summary">
+        <strong>Total: <span id="cartTotal">KES 0</span></strong>
+        <div class="actions">
+          <button id="clearCart" class="btn btn-ghost" type="button">Clear Cart</button>
+          <button id="checkout" class="btn btn-primary" type="button">Checkout</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <address><strong>CLIFF BAKES</strong><br>Nairobi, Kasarani — Hunters<br>Phone: +254 798202730</address>
+      <small>© <span id="year"></span> CLIFF BAKES. All rights reserved. <li> Welcome</li></small>
+    </div>
+  </footer>
+  <script src="assets/js/script.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

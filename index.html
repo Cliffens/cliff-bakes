@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CLIFF BAKES — Fresh from the Oven
+    Karibu
+    Welcome
+  </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="navbar" role="navigation" aria-label="Primary">
+      <a class="brand" href="index.html"><img src="images/logo.jpg" alt="CLIFF BAKES " /><span class="name">CLIFF BAKES</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html" aria-current="page">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="search" role="search">
+        <span class="icon">🔎</span>
+        <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products" />
+      </div>
+      <div class="actions">
+        <button id="themeToggle" class="btn btn-ghost" type="button" aria-label="Toggle theme">🌙 Dark</button>
+        <a class="cart" href="cart.html" aria-label="Open cart">🛒 <span class="count" aria-live="polite">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="welcome">
+      <div class="card">
+        <h1 id="welcome"><span id="greeting">Welcome</span></h1>
+        <p class="meta">Today is <strong id="todayDate"></strong>. Explore our freshly baked goodies and add your favorites to the cart.</p>
+      </div>
+      <div class="card">
+        <p><strong>Fresh & Local:</strong> We bake daily and source ingredients from local suppliers to support our community.</p>
+        <p><strong>Open Hours:</strong> Mon–Sat, 7:00 AM – 7:00 PM</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="products">
+      <div class="section-title">
+        <h2 id="products">Popular Products</h2>
+      </div>
+      <div class="products-grid">
+        <!-- Cards: add data- attributes for search & cart -->
+        <article class="product-card" data-name="Mandazi" data-desc="Kenyan doughnuts">
+          <figure><img src="images/Mandazi.webp" alt="Mandazi"></figure>
+          <div class="content">
+            <h3>Mandazi</h3>
+            <p class="desc">Golden, fluffy, and lightly sweet Kenyan doughnuts perfect for breakfast or tea.</p>
+          </div>
+          <div class="meta-row">
+            <span class="price">KES 20</span>
+            <button class="btn btn-primary" data-add data-id="mandazi" data-name="Mandazi" data-price="30" data-img="images/Mandazi.webp">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Vanilla Cake Slice" data-desc="Vanilla cake with buttercream">
+          <figure><img src="images/Cake slice.jpg" alt="Cake Slice"></figure>
+          <div class="content">
+            <h3>Vanilla Cake Slice</h3>
+            <p class="desc">Moist vanilla cake with buttercream frosting—great for celebrations or a sweet treat.</p>
+          </div>
+          <div class="meta-row">
+            <span class="price">KES 100</span>
+            <button class="btn btn-primary" data-add data-id="cake slice" data-name="Vanilla Cake Slice" data-price="100" data-img="images/cake slice.jpg">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Bread Loaf" data-desc="Fresh loaf for sandwiches">
+          <figure><img src="images/bread loaf.jpg" alt="Bread Loaf"></figure>
+          <div class="content">
+            <h3>Bread Loaf</h3>
+            <p class="desc">Soft, fresh loaf ideal for sandwiches—baked with care every morning.</p>
+          </div>
+          <div class="meta-row">
+            <span class="price">KES 100</span>
+            <button class="btn btn-primary" data-add data-id="bread loaf" data-name="Bread Loaf" data-price="100" data-img="images/bread loaf.jpg">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Samosa" data-desc="Crispy savoury snack">
+          <figure><img src="images/Samosa.webp" alt="Samosa"></figure>
+          <div class="content">
+            <h3>Samosa</h3>
+            <p class="desc">Crispy pastry filled with spiced mince—perfect on the go.</p>
+          </div>
+          <div class="meta-row">
+            <span class="price">KES 50</span>
+            <button class="btn btn-primary" data-add data-id="samosa" data-name="Samosa" data-price="50" data-img="images/samosa.webp">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Chocolate Donut" data-desc="Glazed donut">
+          <figure><img src="images/Chocolate donut.jpg" alt="Chocolate Donut"></figure>
+          <div class="content">
+            <h3>Chocolate Donut</h3>
+            <p class="desc">Soft donut with chocolate glaze for your sweet tooth.</p>
+          </div>
+          <div class="meta-row">
+            <span class="price">KES 80</span>
+            <button class="btn btn-primary" data-add data-id="choc_donut" data-name="Chocolate Donut" data-price="80" data-img="images/chocolate donut.jpg">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Croissant" data-desc="Buttery flaky pastry">
+          <figure><img src="images/croissant.jpg" alt="Croissant"></figure>
+          <div class="content">
+            <h3>Croissant</h3>
+            <p class="desc">Buttery and flaky, fresh every morning.</p>
+          </div>
+          <div class="meta-row">
+            <span class="price">KES 90</span>
+            <button class="btn btn-primary" data-add data-id="croissant" data-name="Croissant" data-price="90" data-img="images/croissant.jpg">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Chocolate Chip Cookies" data-desc="Crunchy and sweet">
+          <figure><img src="images/Choc Chip Cookies.jpg" alt="Chocolate Chip Cookies"></figure>
+          <div class="content">
+            <h3>Chocolate Chip Cookies (4 pcs)</h3>
+            <p class="desc">Crunchy on the edges, soft inside, loaded with chocolate chips.</p>
+          </div>
+          <div class="meta-row">
+            <span class="price">KES 120</span>
+            <button class="btn btn-primary" data-add data-id="cookies" data-name="Chocolate Chip Cookies (4 pcs)" data-price="120" data-img="images/Choc Chip Cookies.jpg">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-name="Blueberry Muffin" data-desc="Fruit muffin">
+          <figure><img src="images/blueberry muffin.jpg" alt="Blueberry Muffin"></figure>
+          <div class="content">
+            <h3>Blueberry Muffin</h3>
+            <p class="desc">Soft muffin bursting with blueberries and vanilla.</p>
+          </div>
+          <div class="meta-row">
+            <span class="price">KES 100</span>
+            <button class="btn btn-primary" data-add data-id="blueberry_muffin" data-name="Blueberry Muffin" data-price="100" data-img="images/blueberry muffin.jpg">Add to Cart</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <address>
+        <strong>CLIFF BAKES</strong><br>Nairobi, Kasarani — Hunters<br>Phone: +254 798202730
+      </address>
+      <small>© <span id="year"></span> CLIFF BAKES. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

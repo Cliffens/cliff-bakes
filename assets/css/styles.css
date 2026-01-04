@@ -1,0 +1,96 @@
+:root {
+  --bg: #fffdf9;
+  --surface: #ffffff;
+  --text: #1f2328;
+  --muted: #6b7280;
+  --brand: #b03035; /* maroon */
+  --accent: #f0b429; /* golden */
+  --ring: rgba(240,180,41,0.7);
+  --shadow: 0 10px 24px rgba(0,0,0,0.10);
+  --font: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Noto Sans", Arial, sans-serif;
+}
+body.dark {
+  --bg: #0f1115; --surface: #171a21; --text: #eef2f7; --muted: #9aa4b2; --shadow: 0 10px 24px rgba(0,0,0,0.45);
+}
+* { box-sizing: border-box }
+html { scroll-behavior: smooth }
+body { margin: 0; font-family: var(--font); background: var(--bg); color: var(--text); line-height: 1.6 }
+
+/* Header */
+header { position: sticky; top: 0; backdrop-filter: saturate(140%) blur(6px); background: color-mix(in srgb, var(--surface), transparent 8%); box-shadow: var(--shadow); z-index: 50 }
+.navbar { display: flex; align-items: center; gap: 1rem; justify-content: space-between; max-width: 1100px; margin: 0 auto; padding: .75rem 1rem }
+.brand { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--text) }
+.brand img { width: 40px; height: 40px; border-radius: 50% }
+.brand .name { font-weight: 700; letter-spacing: .3px }
+
+nav { flex: 1 }
+nav ul { list-style: none; display: flex; align-items: center; gap: .5rem; margin: 0; padding: 0; flex-wrap: wrap }
+nav a { text-decoration: none; color: var(--text); padding: .55rem .75rem; border-radius: 10px; transition: background .2s, transform .12s }
+nav a:hover { background: color-mix(in srgb, var(--accent), transparent 85%); transform: translateY(-1px) }
+nav a:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px }
+
+.actions { display: flex; align-items: center; gap: .6rem }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .35rem; cursor: pointer; border-radius: 12px; border: none; min-height: 44px; padding: .6rem .9rem; transition: transform .12s, filter .16s, background .2s }
+.btn:active { transform: scale(.98) }
+.btn:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px }
+.btn-primary { background: var(--brand); color: #fff; box-shadow: 0 10px 20px rgba(176,48,53,.25) }
+.btn-primary:hover { filter: brightness(1.05) }
+.btn-ghost { background: var(--surface); color: var(--text); border: 1px solid color-mix(in srgb, var(--text), transparent 85%) }
+
+.cart { display: inline-flex; align-items: center; gap: .35rem; padding: .35rem .6rem; border-radius: 999px; background: color-mix(in srgb, var(--brand), transparent 88%); color: var(--brand) }
+.cart .count { font-weight: 700 }
+
+/* Search */
+.search { position: relative; max-width: 340px; flex: 1 }
+.search input { width: 100%; background: var(--surface); border: 1px solid color-mix(in srgb, var(--text), transparent 85%); color: var(--text); border-radius: 12px; padding: .6rem .9rem .6rem 2.2rem; min-height: 44px }
+.search .icon { position: absolute; left: .6rem; top: 50%; transform: translateY(-50%); opacity: .65 }
+
+main { max-width: 1100px; margin: 1.4rem auto; padding: 0 1rem }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: 1.3fr 1fr; gap: 1rem; align-items: center; margin-bottom: 1rem }
+.card { background: var(--surface); padding: 1rem; border-radius: 16px; box-shadow: var(--shadow) }
+.hero .meta { color: var(--muted) }
+
+/* Products */
+.section-title { display:flex; align-items:center; justify-content:space-between; gap:.75rem; flex-wrap:wrap }
+.products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem }
+.product-card { background: var(--surface); border-radius: 16px; box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column; transition: transform .16s, box-shadow .2s }
+.product-card:hover { transform: translateY(-3px) }
+.product-card figure { margin: 0 }
+.product-card img { width: 100%; height: 180px; object-fit: cover; display: block }
+.product-card .content { padding: .75rem 1rem; flex: 1 }
+.product-card h3 { margin: .25rem 0 }
+.product-card .desc { color: var(--muted); font-size: .95rem }
+.product-card .meta-row { display:flex; align-items:center; justify-content:space-between; padding: 0 1rem 1rem; gap:.6rem }
+.price { color: var(--brand); font-weight: 700 }
+
+/* Forms */
+.form-card { background: var(--surface); border-radius: 16px; box-shadow: var(--shadow); padding: 1rem; max-width: 800px; margin: 0 auto }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem }
+.form-grid .full { grid-column: 1 / -1 }
+label { display: block; font-weight: 600; margin-bottom: .25rem }
+input, textarea { width: 100%; padding: .8rem .9rem; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--text), transparent 85%); background: transparent; color: var(--text); min-height: 44px }
+textarea { min-height: 140px }
+
+/* Alerts/Toast */
+.toast { position: fixed; right: 1rem; bottom: 1rem; background: var(--surface); color: var(--text); border: 1px solid color-mix(in srgb, var(--text), transparent 85%); border-radius: 12px; padding: .75rem 1rem; box-shadow: var(--shadow); display:none; z-index: 100 }
+
+/* Cart page */
+.cart-wrap { background: var(--surface); border-radius: 16px; box-shadow: var(--shadow); padding: 1rem }
+.cart-items { display: grid; gap: .75rem }
+.cart-item { display: grid; grid-template-columns: 64px 1fr auto; gap: .75rem; align-items: center; padding-bottom: .75rem; border-bottom: 1px dashed color-mix(in srgb, var(--text), transparent 85%) }
+.cart-item img { width: 64px; height: 64px; object-fit: cover; border-radius: 8px }
+.qty { display:inline-flex; align-items:center; gap:.4rem }
+.qty button { width: 32px; height: 32px; border-radius: 8px }
+.cart-summary { display:flex; align-items:center; justify-content:space-between; margin-top: 1rem }
+
+/* Footer */
+footer { margin-top: 2rem; padding: 1.25rem; background: var(--surface); box-shadow: var(--shadow) }
+footer .foot { max-width: 1100px; margin: 0 auto; display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap }
+address { font-style: normal }
+
+@media (max-width: 860px) { .hero { grid-template-columns: 1fr } .navbar { flex-wrap: wrap; gap: .5rem } .actions { order: 3; width: 100%; justify-content: flex-end } .search { order: 2; width: 100%; max-width: 100% } }
+@media (max-width: 480px) { nav a { padding: .5rem } .product-card .meta-row .btn { width: 100% } }

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — CLIFF BAKES</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="navbar" role="navigation" aria-label="Primary">
+      <a class="brand" href="index.html"><img src="images/logo.jpg" alt="CLIFF BAKES logo" /><span class="name">CLIFF BAKES</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Products</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <button id="themeToggle" class="btn btn-ghost" type="button" aria-label="Toggle theme">🌙 Dark</button>
+        <a class="cart" href="cart.html" aria-label="Open cart">🛒 <span class="count" aria-live="polite">0</span></a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="form-card" aria-labelledby="aboutTitle">
+      <h1 id="aboutTitle">About CLIFF BAKES</h1>
+      <p>CLIFF BAKES is a friendly neighborhood bakery serving Nairobi’s Kasarani (Hunters) and nearby areas. We specialize in fresh mandazi, loaves, cakes, and pastries made with quality ingredients and lots of care.</p>
+      <h2>Our Mission</h2>
+      <p>Bring warmth to the community with affordable, fresh baked goods—always supporting local suppliers and maintaining high hygiene standards.</p>
+      <h2>Our Story</h2>
+      <p>Started as a small home kitchen project, our bakery grew through passion and trust. Today, we proudly serve students, families, and professionals with daily bakes.</p>
+      <h2>Meet the Team</h2>
+      <ul>
+        <li><strong>Chief Khalifa</strong> — Head Baker</li>
+        <li><strong>Ms Agatha</strong> — Operations</li>
+        <li><strong>Deborah</strong> — Customer Care</li>
+      </ul>
+    </article>
+  </main>
+  <footer>
+    <div class="foot">
+      <address><strong>CLIFF BAKES</strong><br>Nairobi, Kasarani — Hunters<br>Phone: +254 798202730</address>
+      <small>© <span id="year"></span> CLIFF BAKES. All rights reserved.</small>
+    </div>
+  </footer>
+  <script src="assets/js/script.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
